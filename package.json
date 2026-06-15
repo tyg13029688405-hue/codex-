@@ -1,0 +1,28 @@
+{
+  "name": "skillsense",
+  "version": "0.1.0",
+  "description": "Local-first workflow observer for Claude Code and Codex.",
+  "type": "commonjs",
+  "bin": {
+    "skillsense": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "check": "npm run build",
+    "eval": "npm run build && node dist/eval/run-eval.js",
+    "acceptance": "npm run build && SKILLSENSE_HOME=.skillsense-acceptance node dist/eval/run-acceptance.js"
+  },
+  "keywords": [
+    "skills",
+    "codex",
+    "claude",
+    "workflow"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^5.9.3"
+  }
+}

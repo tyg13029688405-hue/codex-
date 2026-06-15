@@ -1,0 +1,11 @@
+node_modules/
+.npm-cache/
+.skillsense-test/
+.skillsense*/
+dist/
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+evaluation-report.json
+.DS_Store

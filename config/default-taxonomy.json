@@ -1,0 +1,56 @@
+{
+  "task_type": {
+    "code_quality": ["code_review", "security_review", "performance_review", "maintainability_review", "accessibility_review", "dependency_risk_review"],
+    "code_generation": ["write_feature", "write_component", "write_function", "write_script", "write_cli", "write_api_endpoint", "write_unit_tests", "write_integration_tests", "write_e2e_tests", "write_mocks"],
+    "debugging": ["diagnose_error", "fix_bug", "investigate_test_failure", "investigate_build_failure", "investigate_runtime_issue", "reproduce_bug", "explain_error_log"],
+    "refactoring": ["refactor_module", "simplify_code", "split_component", "extract_function", "improve_types", "remove_duplication", "migrate_api_usage"],
+    "documentation": ["write_readme", "write_api_doc", "write_changelog", "write_release_notes", "write_inline_comments", "write_usage_guide", "summarize_code", "summarize_pr", "summarize_prd", "write_adr"],
+    "agent_workflow": ["create_skill", "improve_skill", "create_agent_instruction", "create_workflow", "debug_agent_behavior", "design_tool_usage"],
+    "education": ["essay_scoring", "writing_assessment", "language_feedback", "exam_rubric_review", "essay_revision"],
+    "unknown": ["other"]
+  },
+  "input_dependency": {
+    "code": ["code_snippet", "code_file", "code_diff", "full_repository", "module_context"],
+    "runtime_signal": ["error_log", "stack_trace", "test_failure_output", "build_output", "terminal_output"],
+    "repo_context": ["project_structure", "dependency_config", "package_manifest", "build_config", "test_config"],
+    "style_context": ["team_rule", "style_guide", "output_format_rule", "tone_rule", "coding_standard"],
+    "agent_context": ["existing_skill", "prompt_template", "agent_instruction", "tool_description", "workflow_doc"],
+    "education_context": ["essay_text", "scoring_rubric", "exam_prompt", "grading_standard", "chart_description"],
+    "unknown": ["other"]
+  },
+  "output_goal": {
+    "analysis_report": ["review_report", "risk_list", "bug_analysis", "performance_analysis", "security_findings", "tradeoff_analysis"],
+    "code_artifact": ["implementation_patch", "source_code", "refactored_code", "unit_test_file", "script_file", "cli_command", "config_file"],
+    "documentation_artifact": ["readme", "api_doc", "changelog", "release_notes", "adr", "usage_guide", "pr_description"],
+    "planning_artifact": ["task_plan", "technical_plan", "migration_plan", "implementation_steps", "acceptance_criteria", "test_plan"],
+    "debugging_artifact": ["root_cause", "reproduction_steps", "fix_plan", "patch_suggestion", "verification_steps"],
+    "agent_artifact": ["skill_md", "prompt_template", "agent_instruction", "workflow_doc", "tool_usage_guide"],
+    "education_artifact": ["score_report", "writing_feedback", "revision_suggestions", "rubric_breakdown"],
+    "unknown": ["other"]
+  },
+  "output_format": {
+    "markdown": ["markdown_sections", "markdown_bullets", "markdown_table", "markdown_checklist", "markdown_code_blocks"],
+    "structured_data": ["json", "yaml", "csv", "xml", "toml"],
+    "code": ["source_code", "patch_diff", "shell_command", "sql", "config_snippet"],
+    "list": ["severity_list", "priority_list", "step_list", "checklist", "issue_list", "risk_register"],
+    "document_structure": ["prd_sections", "adr_sections", "release_note_sections", "test_case_template", "api_doc_template", "skill_md_sections"],
+    "education_structure": ["scoring_sections", "rubric_breakdown", "criteria_score_list"],
+    "unknown": ["other"]
+  },
+  "tool_behavior": {
+    "read": ["read_file", "inspect_repo", "read_logs", "read_config", "read_docs"],
+    "write": ["write_file", "edit_file", "create_file", "create_test"],
+    "execute": ["run_tests", "run_build", "run_lint", "run_typecheck", "run_script"],
+    "search": ["search_code", "search_files", "search_web", "search_docs"],
+    "git": ["inspect_diff", "inspect_status", "inspect_log"],
+    "external_tool": ["call_mcp", "use_browser", "use_figma", "use_canva"],
+    "unknown": ["other"]
+  },
+  "fixed_context": {
+    "project_context": ["project_overview", "architecture_context", "module_boundary", "tech_stack", "repo_convention"],
+    "team_context": ["team_rule", "coding_standard", "review_standard", "testing_standard", "naming_convention"],
+    "output_constraint": ["output_format_rule", "tone_rule", "length_rule", "language_rule", "audience_rule"],
+    "workflow_context": ["definition_of_done", "release_process", "pr_process", "qa_process", "deployment_process"],
+    "unknown": ["other"]
+  }
+}
